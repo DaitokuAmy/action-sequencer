@@ -1,4 +1,4 @@
-# ActionSequencer
+# Action Sequencer
 
 Animator で制御しているアクションに対して、Effect、SE、当たり判定、状態遷移などのイベントを時間軸で重ねるための Unity パッケージです。  
 `SequenceClip` に `SignalSequenceEvent` / `RangeSequenceEvent` を配置し、`SequencePlayer` で再生します。
@@ -23,7 +23,7 @@ Animator で制御しているアクションに対して、Effect、SE、当た
 
 ## Requirements
 
-- Unity `6000.0` 以降
+- Unity 6.0（`6000.0`）以降
 
 ## Installation
 
