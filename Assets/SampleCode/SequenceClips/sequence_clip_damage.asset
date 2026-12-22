@@ -44,7 +44,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fc24e13f709b247bbba00cef11701e68, type: 3}
   m_Name: TimerRangeSequenceEvent
   m_EditorClassIdentifier: Assembly-CSharp::Test.TimerRangeSequenceEvent
-  label: 
+  label: "\u30C6\u30B9\u30C8/\u30BF\u30A4\u30DE\u30FC\u3042\u3042"
   active: 1
   enterTime: 0.4
   exitTime: 2.6333334
